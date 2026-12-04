@@ -2,6 +2,8 @@
 
 Poltertype is a small browser lesson for people learning HTML forms. It makes two invisible `label[for]` / `input[id]` bugs visible through native browser behavior.
 
+**Live app:** https://syedsaadhhh.github.io/poltertype/
+
 **First click:** open **Specimen 02 — Twin IDs**, then click the visible **Billing Street** label. Shipping Street receives focus because both address groups reuse the same IDs.
 
 ## The two specimens

@@ -73,9 +73,9 @@ After judging, possible follow-up work could explore more authored lessons or ad
 
 ## Required links
 
-- Source: **[BLOCKED until public repository is verified]**
-- Live app: **[BLOCKED until GitHub Pages is verified]**
-- Public YouTube demo: **[BLOCKED until upload and signed-out playback are verified]**
+- Source: https://github.com/Syedsaadhhh/poltertype
+- Live app: https://syedsaadhhh.github.io/poltertype/
+- Public YouTube demo: **[BLOCKED until the entrant’s recorded video is uploaded and signed-out playback is verified]**
 
 ## YouTube upload copy
 
@@ -89,7 +89,7 @@ Built with Kiro’s native Default agent from tracked requirements, design, task
 
 Category: Kiroween 2026 Costume Contest
 
-Source: [ADD VERIFIED PUBLIC REPOSITORY URL]
-Live app: [ADD VERIFIED APP URL]
+Source: https://github.com/Syedsaadhhh/poltertype
+Live app: https://syedsaadhhh.github.io/poltertype/
 
-The narration uses the local Microsoft David Desktop synthetic voice. No music or third-party artwork is used.
+The main judging demo uses the entrant’s own voice and genuine Kiro chat. No music or third-party artwork is used.

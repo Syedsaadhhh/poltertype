@@ -51,18 +51,22 @@ A publishable-file scan covered project text while excluding dependencies, build
 | Build | `npm.cmd run build` | **0** | `tsc --noEmit && vite build`; 17 modules; HTML 6.04 kB, CSS 12.63 kB, JS 28.33 kB. |
 | Production Chromium | `npm.cmd run test:e2e:prod` | **0** | **25 tests passed** in 30.7 s against `vite preview`. |
 
-## Finished demo media
+## Fallback demo media
 
-`submission/demo.mp4` was recorded from the local production build in fresh Playwright contexts. Its 130-second timeline contains the real Twin source-order/repair interactions, Crossed Labels keyboard repair, genuine tracked Kiro spec/source/test files, and the real downloaded Twin starter reopened from disk. A recording-only cursor indicator marks actual click coordinates; native input focus rings remain the browser/app result.
+`submission/demo.mp4` was recorded from the local production build in fresh Playwright contexts. Its 130-second timeline contains real interactions and remains available only as the fallback while the entrant records the main judging demo with their own voice and genuine Kiro chat.
 
-Final `ffprobe` result: H.264 High Profile, 1920×1080, yuv420p; mono AAC at 48 kHz; duration **130.000 seconds**; size **6,203,311 bytes**. Captions render in a dedicated lower band, outside the 1440×900 app frame. Eight extracted frames were inspected across the required sequence. Audio technical checks observed mean −18.6 dB, peak −1.3 dB and expected shot-boundary pauses. Manual audible playback was not available in this agent session and is not claimed.
+Fallback `ffprobe` result: H.264 High Profile, 1920×1080, yuv420p; mono AAC at 48 kHz; duration **130.000 seconds**; size **6,203,311 bytes**. Earlier frame and audio technical inspections remain recorded; manual audible playback was not claimed.
 
-`submission/thumbnail.png` is a 1280×720 frame made from the real repaired Twin view. The local Microsoft David Desktop voice is disclosed in the upload copy. No music or third-party artwork is present.
+`submission/thumbnail.png` is the fallback 1280×720 frame. Further synthetic-narration work stopped at the entrant’s request, and the fallback file was preserved unchanged.
 
 ## Git and public release
 
-At the start of Run 3 the folder was not a Git repository and had no parent repository. `Syedsaadhhh/poltertype` was queried through authenticated GitHub CLI and did not exist. The local initial release commit, explicit publication approval, remote creation, Pages deployment and signed-out verification are tracked in `submission/RELEASE_CHECKLIST.md`.
+At the start of Run 3 the folder was not a Git repository. The reviewed release was later published as public source at https://github.com/Syedsaadhhh/poltertype. GitHub detects the MIT license and exposes root `.kiro/specs/` and `.kiro/steering/`.
+
+GitHub Pages Actions run `47423741940` initially failed at **Configure Pages** because the new repository’s Pages site had not yet been enabled. After enabling Pages with `build_type: workflow`, the same run was rerun and passed both build and deploy jobs. The verified app URL is https://syedsaadhhh.github.io/poltertype/.
+
+A fresh isolated Chromium context verified the public app’s initial duplicate target, source-order change, Shipping counterexample, unique-ID repair in both orders, Crossed Labels repair and a real downloaded Twin starter reopened offline with JavaScript disabled. A separate signed-out context verified the public repository, MIT license and root `.kiro` directory.
 
 ## Demo and submission state
 
-The finished H.264 demo is verified locally and uses genuine tracked Kiro specs/source because chat footage was not captured; no chat lookalike was created. Public video/app/repository URLs and Devpost state remain blocked on entrant authorization and are tracked in the release checklist.
+The 2:10 H.264/AAC file at `submission/demo.mp4` remains a verified fallback and is byte-identical to the ignored backup `submission/.demo-work/demo-run3-fallback.mp4`. The entrant will record the main judging demo with their own voice and genuine Kiro chat, so synthetic-narration revision work stopped and the fallback was not replaced. Public YouTube playback and final Devpost submission remain blocked.
