@@ -15,7 +15,7 @@ Status meanings: **VERIFIED** = observed directly; **BLOCKED** = needs approval/
 | Publishable-file secret scan | VERIFIED | 49 project text files scanned; no configured private-key/token/password patterns matched. Dependencies, build/test output and credentials outside the project were excluded. |
 | MIT license | VERIFIED | `LICENSE`, copyright 2026 Syed Saad. |
 | Root `.kiro/` specs and steering included | VERIFIED | `.kiro/specs/` and `.kiro/steering/` are in the release inventory. |
-| Local Git repository / release commit | NOT RUN | Repository initialization and reviewed initial commit pending final gates. |
+| Local Git repository / release commit | VERIFIED | Git initialized on `main`; reviewed initial release commit `d5eb47b9333c5efa6ba1a5a4f93fbbd6478586ca`. |
 
 ## Public source and app
 
@@ -33,12 +33,14 @@ Status meanings: **VERIFIED** = observed directly; **BLOCKED** = needs approval/
 
 | Item | Status | Path / result |
 |---|---|---|
-| Narration and captions | VERIFIED | `submission/narration.txt`, `submission/captions.srt`; narration text is 290 words in `submission/DEMO_SCRIPT.md`. |
-| Genuine Kiro evidence plan | VERIFIED | Uses real tracked spec and implementation files; explicitly discloses that chat footage was not captured. |
-| Finished H.264 MP4 | NOT RUN | Target `submission/demo.mp4`. |
-| Thumbnail | NOT RUN | Target `submission/thumbnail.png`. |
-| ffprobe duration/codecs | NOT RUN | Must confirm under 3:00, H.264 video and audio stream. |
-| Frame/audio inspection | NOT RUN | Must inspect hook, flip, repair, Kiro files and exported-file frames; listen to audio if present. |
+| Narration and captions | VERIFIED | `submission/narration.txt`, `submission/captions.srt`; narration is 290 words. Local Microsoft David Desktop synthetic voice is disclosed. |
+| Genuine Kiro evidence | VERIFIED | Finished video shows real tracked spec, implementation and stronger test files; it explicitly discloses that chat footage was not captured. |
+| Finished H.264 MP4 | VERIFIED | `submission/demo.mp4`; 130.000 s (2:10), 1920×1080 H.264 High/yuv420p, 6,203,311 bytes. |
+| Thumbnail | VERIFIED | `submission/thumbnail.png`; 1280×720, built from the real repaired Twin frame. |
+| ffprobe duration/codecs | VERIFIED | H.264 video plus mono AAC audio at 48 kHz; duration is under 3:00. |
+| Required visual frame inspection | VERIFIED | Extracted frames at 0:05, 0:18, 0:38, 0:58, 1:10, 1:22, 1:43 and 2:02. Wrong focus, flip, repair, Crossed proof, Kiro files, downloaded file and final app are readable. Captions sit in a separate bottom band and do not cover the app. |
+| Audio technical inspection | VERIFIED | Audio stream is present; mean level −18.6 dB, peak −1.3 dB, and expected shot-boundary pauses were detected. |
+| Manual audible playback | NOT RUN | This agent session has no audio-monitoring channel; no claim of listening is made. Entrant should play the MP4 once before upload. |
 | Public YouTube upload approval | BLOCKED | Entrant must explicitly approve upload/publication. |
 | Public YouTube playback | BLOCKED | A local MP4 is not the required link; URL absent. |
 
