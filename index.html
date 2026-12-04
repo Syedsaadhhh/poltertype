@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#F2EBDD">
+    <title>Poltertype — The Ghost Is the Wire</title>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead__inner">
+        <p class="wordmark">Poltertype</p>
+        <p class="edition">Kiroween specimen desk · local browser lesson</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div>
+          <p id="specimen-kicker" class="eyebrow">Specimen 01 · Crossed Labels</p>
+          <h1 id="page-title">The Ghost Is the Wire</h1>
+          <p id="specimen-promise" class="promise">Click <strong>Email address</strong>. See where it really goes.</p>
+        </div>
+        <dl class="accession" aria-label="Current specimen record">
+          <div><dt>Accession</dt><dd id="accession-number">PT–01</dd></div>
+          <div><dt>Medium</dt><dd>Native HTML</dd></div>
+          <div><dt>State</dt><dd id="specimen-state">Crossed</dd></div>
+        </dl>
+      </section>
+
+      <nav id="specimen-selector" class="specimen-selector" aria-label="Choose a specimen" hidden></nav>
+
+      <section id="specimen-stage" class="specimen-stage" aria-label="Current specimen and wiring X-ray">
+        <article class="specimen-sheet" aria-labelledby="preview-heading">
+          <header class="sheet-heading">
+            <div>
+              <p class="tag">What you see</p>
+              <h2 id="preview-heading">Community signup</h2>
+            </div>
+            <p id="specimen-id" class="specimen-id">crossed-labels-v1</p>
+          </header>
+          <p id="specimen-instruction" class="instruction">Both labels look ordinary. Try clicking Email address before you reveal the wiring.</p>
+          <section class="command-deck command-deck--primary" aria-labelledby="actions-heading">
+            <div class="command-deck__heading">
+              <p class="tag">Next action</p>
+              <h2 id="actions-heading">Inspect, repair, prove</h2>
+            </div>
+            <div class="actions actions--primary">
+              <button type="button" id="reveal" class="button button--dark" aria-expanded="false" aria-controls="revealed-panel">Reveal connections</button>
+              <button type="button" id="reconnect" class="button button--spectral">Reconnect labels</button>
+              <button type="button" id="repair-twin" class="button button--spectral" hidden>Repair duplicate IDs</button>
+            </div>
+          </section>          <div id="preview" class="native-preview"></div>
+        </article>
+
+        <section class="command-deck command-deck--secondary" aria-label="Save, recovery and export actions">
+          <div class="actions actions--secondary">
+            <button type="button" id="save" class="button">Save draft</button>
+            <button type="button" id="disconnect" class="button">Disconnect Email label</button>
+            <button type="button" id="restore" class="button">Restore saved repair</button>
+            <button type="button" id="download" class="button">Download starter HTML</button>
+            <button type="button" id="download-twin" class="button" hidden>Download Twin IDs starter HTML</button>
+          </div>
+          <div class="command-feedback">
+            <p id="status" role="status"></p>
+            <p id="guard-message" role="alert"></p>
+            <p id="download-note"></p>
+          </div>
+          <dl id="saved-info" class="saved-info">
+            <div><dt>Last saved draft</dt><dd id="saved-at">Not saved on this device</dd></div>
+            <div><dt>Saved correct checkpoint</dt><dd id="checkpoint-at">None</dd></div>
+          </dl>
+        </section>
+        <aside id="revealed-panel" class="xray-panel" aria-labelledby="revealed-heading" hidden>
+          <header class="xray-heading">
+            <p class="tag tag--dark">Where it really goes</p>
+            <h2 id="revealed-heading">Wiring X-ray</h2>
+          </header>
+          <p id="native-status-line" class="native-status-line"></p>
+          <p id="xray-warning" class="xray-warning" role="alert"></p>
+          <div id="wire-cards" class="wire-cards"></div>
+          <h3 class="evidence-heading">Native label evidence</h3>
+          <dl id="label-evidence" class="label-evidence"></dl>
+          <ul id="revealed" class="route-summary" aria-label="Connection text equivalents"></ul>
+          <p class="technical-note">Observed from each live <code>label.control</code> and the mounted inputs’ native <code>labels</code> collections.</p>
+        </aside>
+
+        <svg id="wire-svg" class="wire-svg" aria-hidden="true" focusable="false" hidden></svg>
+      </section>
+
+      <section id="comparison-section" class="comparison-panel" aria-labelledby="comparison-heading">
+        <header>
+          <p class="tag">Specimen record</p>
+          <h2 id="comparison-heading">Original → current</h2>
+        </header>
+        <p id="comparison-message"></p>
+        <div class="table-scroll">
+          <table id="comparison">
+            <thead>
+              <tr>
+                <th scope="col">Label</th>
+                <th scope="col">Original target</th>
+                <th scope="col">Current target</th>
+                <th scope="col">Matches lesson</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer class="scope" aria-label="What this lesson covers">
+        <p>Crossed Labels is one of two authored lesson fixtures.</p>
+        <p>The downloaded starter does not collect responses.</p>
+        <p>This check covers only the two supported label relationships.</p>
+      </footer>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,203 @@
+.specimen-selector {
+  align-items: center;
+  padding: 0 0 var(--s-3);
+  border-bottom: 1px solid var(--rule);
+}
+
+.specimen-selector__button {
+  min-height: 2.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+}
+
+.specimen-selector__button--active {
+  background: var(--slate);
+  color: var(--paper);
+}
+
+/* Primary action stays beside/below the live preview, before expanded evidence. */
+.specimen-stage {
+  grid-template-rows: auto 1fr;
+}
+
+.specimen-stage > .specimen-sheet {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.specimen-sheet > .command-deck--primary {
+  display: block;
+  margin: 0 0 var(--s-4);
+  padding: var(--s-3);
+  border-style: dashed;
+  background: var(--paper-2);
+}
+
+.specimen-sheet > .command-deck--primary .command-deck__heading {
+  border-right: 0;
+  border-bottom: 1px solid var(--rule);
+  padding: 0 0 var(--s-2);
+  margin-bottom: var(--s-2);
+}
+
+.specimen-stage > .command-deck {
+  grid-column: 1;
+  grid-row: 2;
+  align-self: start;
+  display: block;
+  margin: 0;
+  padding: var(--s-4);
+}
+
+.specimen-stage > .command-deck .command-deck__heading {
+  border-right: 0;
+  border-bottom: 1px dashed var(--rule);
+  padding: 0 0 var(--s-2);
+  margin-bottom: var(--s-3);
+}
+
+.specimen-stage > .command-deck .actions--secondary,
+.specimen-stage > .command-deck .command-feedback,
+.specimen-stage > .command-deck .saved-info {
+  margin-top: var(--s-3);
+}
+
+.specimen-stage > .command-deck .command-feedback,
+.specimen-stage > .command-deck .saved-info {
+  grid-column: auto;
+}
+
+.specimen-stage > .xray-panel {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+
+.twin-specimen {
+  display: grid;
+  gap: var(--s-3);
+}
+
+.source-order-lab {
+  padding: var(--s-3);
+  border: 1px dashed var(--rule);
+  background: var(--paper-2);
+}
+
+.source-order-lab h3 {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+}
+
+.source-order-lab p {
+  margin: var(--s-1) 0 0;
+  font-size: 0.76rem;
+}
+
+.source-order-lab__controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  margin-top: var(--s-2);
+}
+
+.source-order-lab__controls .button {
+  min-height: 2.25rem;
+  font-size: 0.78rem;
+}
+
+.source-order-lab__status {
+  padding-top: var(--s-2);
+  border-top: 1px solid var(--rule);
+  font-family: var(--font-mono);
+}
+
+.twin-specimen--stress-active .source-order-lab {
+  border-style: solid;
+  border-color: var(--danger);
+  box-shadow: inset 4px 0 0 var(--danger);
+}
+
+.twin-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-4);
+}
+
+/* Only the active experiment pins visual placement while DOM order changes. */
+.twin-groups[data-order-stress='true'] {
+  grid-template-areas: 'shipping billing';
+}
+
+.twin-groups[data-order-stress='true'] > [data-group='shipping'] {
+  grid-area: shipping;
+}
+
+.twin-groups[data-order-stress='true'] > [data-group='billing'] {
+  grid-area: billing;
+}
+
+.address-card {
+  min-width: 0;
+  padding: var(--s-3);
+  border: 1px solid var(--rule);
+  background: var(--paper);
+}
+
+.address-card h3 {
+  margin: 0 0 var(--s-3);
+  padding-bottom: var(--s-2);
+  border-bottom: 1px solid var(--rule);
+  font-size: 1rem;
+}
+
+.twin-field {
+  grid-template-columns: 0.9rem minmax(0, 1fr);
+  gap: var(--s-1) var(--s-2);
+  margin-bottom: var(--s-3);
+}
+
+.twin-field:last-child {
+  margin-bottom: 0;
+}
+
+/* Twin proof uses group-qualified live text; decorative SVG remains Crossed-only. */
+.specimen-stage--twin .wire-svg {
+  display: none !important;
+}
+
+.specimen-stage--twin .native-preview {
+  max-width: 55rem;
+}
+
+/* Keep the live Twin experiment readable when its optional X-ray is closed. */
+.specimen-stage--twin:has(> .xray-panel[hidden]) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (max-width: 900px) {
+  .twin-groups {
+    grid-template-columns: 1fr;
+  }
+
+  .twin-groups[data-order-stress='true'] {
+    grid-template-areas: 'shipping' 'billing';
+  }
+}
+
+@media (max-width: 700px) {
+  .specimen-selector {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .specimen-stage > .specimen-sheet,
+  .specimen-stage > .command-deck,
+  .specimen-stage > .xray-panel {
+    grid-column: 1;
+  }
+
+  .specimen-stage > .specimen-sheet { grid-row: 1; }
+  .specimen-stage > .command-deck { grid-row: 2; }
+  .specimen-stage > .xray-panel { grid-row: 3; }
+}

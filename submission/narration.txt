@@ -1,0 +1,13 @@
+For people building their first forms, everything can look right while the HTML points somewhere else. In Twin IDs, I click Billing Street. Shipping gets focus. I flip only the HTML order. The cards stay put, but Billing now targets Billing.
+
+Now I neutralize focus and click Shipping Street. It also lands in Billing. Reordering repaired nothing. Both labels still use for equals street, and duplicate IDs make the browser choose the first matching input.
+
+The repair is specific: give Billing unique IDs and reconnect its labels. Billing now finds Billing; Shipping finds Shipping. Flip back to Shipping-first and repeat. Each native label reaches its intended input in either tested order.
+
+Crossed Labels confirms the idea another way. Email first focuses Full name. Reveal reads the label dot control relationship. I reach Reconnect with the keyboard, activate it, and Email now focuses Email.
+
+Kiro built this in three runs. Run one turned requirements into native fixtures, browser guards, offline export, and a clock-rollback fix. Run two added Twin IDs and the source-order proof. Run three strengthened neutral-focus and active-switch tests, then prepared release. These are genuine Kiro spec and implementation files; chat footage was not captured. OpenCode provided external research, prompt coaching, and independent QA.
+
+Back in the repaired Twin, I exit the experiment, download the real starter, and open it from disk. Its Shipping and Billing labels focus their own fields without the Poltertype app. Automated tests separately repeat this with JavaScript disabled and the browser offline.
+
+Poltertype is two small lessons for people building their first forms. See the relationship, change the cause, and keep the working HTML. It is not a general auditor or automated accessibility score. The source, live app, and test evidence are linked with the entry.
